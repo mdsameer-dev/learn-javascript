@@ -10,6 +10,7 @@ cityName = "Mumbai";
 // prefer not use var
 // because of issue in block scope & functional scope.
 // multiple value print use console.table
+// const ka matlab value lock hona nahi balki reassignment lock hona hai.
 
 accountEmail = "attu@google.com"
 accountPassword = "jkl789"

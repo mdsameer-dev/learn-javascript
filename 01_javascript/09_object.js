@@ -96,3 +96,17 @@ console.log(Object.values(profile));
 console.log(Object.entries(profile));
 // console.log(Object.hasOwn('email'));             // wrong syntax
 console.log(profile.hasOwnProperty('isLoggedIn'));  // true
+
+// Destructuring Of Object.
+
+const course = {
+    courseName: "JavaScript Course",
+    price: 1199,
+    teacherName: "Hitesh Sir",
+    timing: "10:00 AM",
+}
+// console.log(course.teacherName); // Hitesh Sir
+
+const {courseName: cName} = course
+console.log(cName);
+

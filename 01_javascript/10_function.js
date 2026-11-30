@@ -96,3 +96,63 @@ function logginUserMassage (userName) {
     return `${userName} just logged in`
 }
 console.log(logginUserMassage("Sameer"));
+
+
+// shopping card
+
+// rest operator syntax // ...
+
+// function calculateCartPrice (num1) {
+//     return num1
+// }
+// console.log(calculateCartPrice(200, 300, 400));    // 200
+
+
+
+// function calculateCartPrice (...num1) {
+//     return num1
+// }
+// console.log(calculateCartPrice(200, 300, 400));           // [ 200, 300, 400 ]
+
+
+
+function calculateCartPrice (val1, val2, ...num1) {
+    return num1
+}
+console.log(calculateCartPrice(200, 300, 400, 600, 800));    // [ 400, 600, 800 ]
+
+
+// How to pass an object to a function.
+
+const myUser = {
+    userId: "saffan@75",
+    userLastName: "Saffan",
+    userAge: 20
+}
+
+function handleObject(anyObject) {
+    console.log(`Username is ${anyObject.userLastName} user id ${anyObject.userId} & user age is ${anyObject.userAge}`);
+}
+handleObject(myUser) // Username is Saffan user id saffan@75 & user age is 20.
+
+// another way
+
+handleObject({
+    userId: "mdzakwan",
+    userLastName: "Zakwan",
+    userAge: 10,
+})
+//Username is Zakwan user id mdzakwan & user age is 10
+
+
+// How to pass an object to a array.
+
+const myNewArray = [100, 300, 500, 700]
+function returnThirdValue (getArray) {
+    return getArray[2]
+}
+
+// console.log(returnThirdValue(myNewArray));
+
+// console.log(returnThirdValue([100, 300, 500, 700,]));
+

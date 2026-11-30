@@ -84,7 +84,15 @@ function user (user1, user2, user3) {
     let outPut = user1 + user2 + user3
     return outPut
 }
-let sam22 = user (20 + 423 + 234)
-console.log(sam22);
+let sam22 = user (20, 49, 49)
+console.log(sam22);    // 118
 
 
+// let sam22 = user (20 + 423 + 234)      //   + don't use
+// console.log(sam22);        // NaN
+
+let userName = "Sameer"
+function logginUserMassage (userName) {
+    return `${userName} just logged in`
+}
+console.log(logginUserMassage("Sameer"));

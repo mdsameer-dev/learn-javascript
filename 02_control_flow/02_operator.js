@@ -7,7 +7,19 @@
 // !=  -   not equal to    3 != 2  // true
 // === -   triple equal to
 // !== -   strict inequality operator
+// **  -   exponentiation
+// &&  -   Logical AND
+// ||  -   Logical OR
+// !   -   Logical NOT
+// >>  -   right shift
+// >>  -   left shit
 
 
+const userLoggedIn = true
+const debitCard = true
+const feePaid = true
 
-
+if (userLoggedIn && debitCard && feePaid) {
+    console.log("User successfully loged in.");
+}
+// User successfully loged in.

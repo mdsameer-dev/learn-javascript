@@ -1,9 +1,9 @@
-// switch (key) {
+// switch (key) {  // (key) value that i need to check every time.
 //     case value:
         
-//         break;            //  Switch Syntax
+//         break;           // break stops the control flow after it is executed.
 
-//     default:
+//     default:             //  Switch Syntax
 //         break;
 // }
 
@@ -19,3 +19,5 @@ switch (dateOfBirth) {
     console.log("29");
     break;
 }
+
+// 28

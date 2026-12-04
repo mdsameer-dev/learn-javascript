@@ -18,5 +18,17 @@
 
 for (let i = 0; i <= 10; i++) {
     const element = i;
-    console.log(element);   
+    console.log(element);
+}
+
+// even number
+
+for (let i = 2; i <= 100; i+= 2) {
+    console.log(i);
+}
+
+// odd number
+
+for (let i = 1; i < 100; i+=2) {
+    console.log(i);
 }

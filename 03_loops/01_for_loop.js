@@ -1,8 +1,20 @@
 // for loop
+// a loop is a programming structure that executes a block of code repeatedly until a specified condition becomes false.
+// iteration - one complete execution of the loop body is called an iteration.
 
-// for (let index = 0; index < array.length; index++) {
-//     const element = array[index]; 
+// for (initialization; condition; update) {
+//     // code to execute
 // }
+
+// initialization	 let i = 1
+// condition	     i <= 5
+// update	         i++
+
+// for (let i = 1; i <= 5; i++) {
+//     console.log(i);
+// }
+// The loop runs while the condition is true and stops when it becomes false.
+// initialization happens only once and the condition is checked before each iteration.
 
 for (let i = 0; i <= 10; i++) {
     const element = i;

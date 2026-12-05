@@ -32,3 +32,15 @@ while (myArr < myArray.length) {
     // console.log(myArray[myArr])
     myArr = myArr + 1
 }
+
+let score = 1
+do {
+    console.log(score);
+    score++
+} while (score <= 10)
+
+let score1 = 11 
+do {
+    console.log(score1);   // 11
+    score1++
+} while (score1 <= 10)     // 11

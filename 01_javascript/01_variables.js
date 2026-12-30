@@ -12,8 +12,11 @@ cityName = "Mumbai";
 // multiple value print use console.table
 // const ka matlab value lock hona nahi balki reassignment lock hona hai.
 
+
 accountEmail = "attu@google.com"
 accountPassword = "jkl789"
 cityName = "Pune"
 
-console.table([accountId, accountEmail, accountPassword, cityName])
+let accountState;  // undefined
+
+console.table([accountId, accountEmail, accountPassword, cityName, accountState])

@@ -1,38 +1,70 @@
-let score = "34abc" // null value is 0 
+let myScore = null
+console.log(myScore);                  // null
+console.log(typeof myScore);           // object
+
+let myScoreChange = Number(myScore)
+console.log(myScoreChange);            // 0
+console.log(typeof myScoreChange);     // number
+
+
+
+let myValue = true
+console.log(myValue);                  // true
+console.log(typeof myValue);           // boolean
+
+let myValueChange = Number(myValue)
+console.log(myValueChange);            // 1
+console.log(typeof myValueChange);     // number
+
+
 
 // null value is 0
 // undefined value is NaN
 // string value is NaN // empty string is 0 "abc" is NaN
-// boolean value false is 0 // 0 false empty = false
-// boolean value true is 1 // 1 true "sameer" = true
+// boolean value false is 0  // 0, false, "" = false
+// boolean value true is 1   // 1, true, "sameer" = true
 // BigInt value is TypeError
 // Symbol value is TypeError
 
-console.log(typeof score); // 1st type
-console.log(typeof(score)); // 2nd type
+let score = "34abc"
+
+// console.log(typeof score); // 1st type
+// console.log(typeof(score)); // 2nd type
 
 let valueInNumber = Number(score) 
-console.log(score);
-console.log(typeof score)
-console.log(typeof valueInNumber); // print Number
-console.log(valueInNumber) // print NaN
+console.log(score);                          // 34abc
+console.log(typeof score);                   // string
+console.log(typeof valueInNumber);           // number
+console.log(valueInNumber)                   // NaN
 
 // Number convert in string
 
 let sumNumber = 88
-console.log(sumNumber); // print 88 is Number
+console.log(sumNumber);                      // print 88 is Number
 
-let stringNumber = String(sumNumber) // change datatype 
-console.log(stringNumber); // print 88 is String
-console.log(typeof stringNumber) // string
+let stringNumber = String(sumNumber)         // change datatype 
+console.log(stringNumber);                   // print 88 is String
+console.log(typeof stringNumber)             // string
+
+// Number convert is boolean
+
+let isLoggedIn = 1
+console.log(isLoggedIn);
+console.log(typeof isLoggedIn);
+
+let isLoggedInBoolean = Boolean(isLoggedIn)
+console.log(isLoggedInBoolean);
+console.log(typeof isLoggedInBoolean);
+
 
 
 //////////// Operation \\\\\\\\\\\\
 
+
 let value = 55
 // let negValue = -value
 // console.log(negValue) print is -55
-console.log(-value); // -55
+console.log(-value);                         // -55
 
 // console.log(2+2);
 // console.log(2-2);

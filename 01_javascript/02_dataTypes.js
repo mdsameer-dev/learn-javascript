@@ -6,7 +6,7 @@
 // ---- Primitive Data Type ---- \\
 
 // string = "abc123"
-// number = 3342 (2 to power 53 minus 1)
+// number = 3342 range (2 to power 53 minus 1)
 // BigInt = 122231n
 // boolean = true/false
 // null = standalone value (return "object")
